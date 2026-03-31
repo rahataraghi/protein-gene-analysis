@@ -1,0 +1,1 @@
+print("Project setup is ready!")
