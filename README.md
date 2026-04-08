@@ -25,33 +25,35 @@ protein-gene-analysis/
 ├── README.md
 └── .gitignore
 
-Setup
-Clone the repository or download the project.
-Create and activate a virtual environment.
-Install the required packages.
+## Setup
 
+1. Clone the repository or download the project.
+2. Create and activate a virtual environment.
+3. Install the required packages.
+
+### Windows PowerShell
+
+```bash
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+```
 
+## Run the project
 
-Run the project:
-
+```bash
 python src/main.py
+```
 
-Output:
+## Output
 
 The final Excel file will be saved here:
+
+```text
 output/protein_gene_analysis.xlsx
+```
 
-APIs used
-EBI Proteins API
-Ensembl REST API
+## APIs used
 
-
----
-
-```bash id="pbe4pr"
-git status
-git add .
-git commit -m "Implement API integration workflow with logging and README"
+- EBI Proteins API
+- Ensembl REST API

@@ -1,3 +1,4 @@
+import os
 import logging
 
 import gene_service
@@ -24,6 +25,8 @@ def main():
         how="left"
     )
 
+    os.makedirs("output", exist_ok=True)
+
     output_file = "output/protein_gene_analysis.xlsx"
     final_df.to_excel(output_file, index=False)
 
@@ -33,3 +36,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
